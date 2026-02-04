@@ -1,0 +1,54 @@
+# AI Life OS Folder Structure
+
+```
+backend/
+  src/
+    app.js
+    server.js
+    application/
+    domain/
+    infrastructure/
+      cache/
+      config/
+      db/
+      providers/
+      queue/
+    interfaces/
+      http/
+        controllers/
+        middlewares/
+        routes/
+    utils/
+frontend/
+  src/
+    app/
+    components/
+    lib/
+    stores/
+    styles/
+  public/
+  next.config.mjs
+  tailwind.config.js
+  postcss.config.js
+  tsconfig.json
+  next-env.d.ts
+  package.json
+
+docs/
+  api-docs.md
+  ai-integration.md
+  architecture-review.md
+  cloud-deployment.md
+  db-schema.md
+  docker.md
+  folder-structure.md
+  mobile-guide.md
+  scaling-roadmap.md
+  security.md
+  seo-guide.md
+  setup.md
+  stripe-setup.md
+
+docker/
+  docker-compose.yml
+```
